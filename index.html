@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Christmas Gift for Bea</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky"></div><div class="orb"></div><div class="orb"></div><div class="orb"></div>
+<button id="music" hidden>Music off</button>
+<section class="scene on"><div class="glass">
+  <h1>Merry Christmas,<br>Bea</h1>
+  <p>I have something wrapped just for you. Turn your sound on.</p>
+  <button class="btn" id="start">See your gift</button>
+</div></section>
+<section class="scene"><div class="glass">
+  <h2>This one is yours</h2>
+  <button id="gift" aria-label="Open the gift"><i class="box"></i><i class="lid"></i></button>
+  <p>Tap the gift to open it</p>
+</div></section>
+<section class="scene"><div class="glass">
+  <h2>Flowers for you</h2>
+  <div class="art" role="img" aria-label="A drawing of flowers"></div>
+  <p>These ones will never wilt. Tap them.</p>
+  <button class="btn" data-go="3">Read my letter</button>
+</div></section>
+<section class="scene"><div class="glass">
+  <h2>My letter to you</h2>
+  <div class="paper" id="letter"></div>
+  <button class="btn" data-go="4">One last thing</button>
+</div></section>
+<section class="scene"><div class="glass">
+  <h1>I love you, Bea</h1>
+  <div class="art" role="img" aria-label="A drawing of flowers"></div>
+  <button class="btn" data-go="1">Open the gift again</button>
+</div></section>
+<script src="flowers.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
